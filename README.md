@@ -1,5 +1,5 @@
 APITestAutomation
-A scalable API Test Automation framework built using Playwright and TypeScript to validate REST API endpoints, verify responses, and ensure API reliability.
+A scalable API Test Automation framework built using Playwright and JavaScript to validate REST API endpoints, verify responses, and ensure API reliability.
 
 🚀 Project Overview
 APITestAutomation is an API automation testing project designed to automate REST API testing using Playwright.
@@ -8,7 +8,7 @@ The framework focuses on validating API requests and responses, HTTP status code
 
 🛠️ Tech Stack
 Automation Tool: Playwright
-Programming Language: TypeScript / JavaScript (update based on your project)
+Programming Language: JavaScript 
 Test Framework: Playwright Test
 API Testing: Playwright APIRequestContext
 Package Manager: npm
