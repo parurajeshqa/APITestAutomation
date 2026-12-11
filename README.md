@@ -103,7 +103,7 @@ Integrate automated test reporting.
 👨‍💻 Author
 Paru Mohan
 
-QA Automation Engineer | Playwright | API Testing | TypeScript
+QA Automation Engineer | Playwright | API Testing | JavaScript
 
 📌 Repository
 GitHub: https://github.com/parurajeshqa/APITestAutomation
